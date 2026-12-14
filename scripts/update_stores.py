@@ -24,8 +24,9 @@ import urllib.request
 from html.parser import HTMLParser
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'stores')
-UA = ('Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) '
-      'Chrome/131.0 Mobile Safari/537.36 OutletStamp-store-list (+https://kimhaengkoo.github.io/outletstamp/)')
+# PC 브라우저 이름으로 받는다 (휴대폰 이름이면 롯데·현대가 모양이 다른 모바일 페이지로 보냄)
+UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) '
+      'Chrome/131.0 Safari/537.36 OutletStamp-store-list (+https://kimhaengkoo.github.io/outletstamp/)')
 
 SS = 'https://www.premiumoutlets.co.kr'
 LT = 'https://www.lotteshopping.com'
