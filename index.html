@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>아울렛 발도장 설치 안내</title>
+<style>
+  @font-face { font-family: Jua; src: url(jua.woff2) format('woff2'); font-display: swap; }
+  :root { --ink:#2B2420; --muted:#8C8078; --pri:#FF5A45; --pri-d:#E2412D; --stamp:#E5372A; --cream:#FFF6EC; --soft:#FFEFE2; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+         background:linear-gradient(#FFF6EC, #FFE9DA); color:var(--ink); font-size:17px; line-height:1.65; word-break:keep-all; }
+  h1, h2, .btn, .num, summary { font-family:Jua, sans-serif; font-weight:400; }
+  header { text-align:center; padding:34px 20px 8px; }
+  .logo { width:96px; height:96px; filter:drop-shadow(0 6px 12px rgba(120,60,20,.18)); }
+  header h1 { margin:8px 0 2px; font-size:34px; line-height:1.25; }
+  header p { margin:0; color:var(--muted); }
+  main { max-width:620px; margin:0 auto; padding:8px 16px 16px; }
+  .shots { display:block; width:100%; height:auto; margin:18px 0 6px; border-radius:22px; }
+  .card { background:#fff; border-radius:26px; padding:20px 20px 16px; margin:16px 0; box-shadow:0 6px 20px rgba(120,60,20,.10); }
+  .warn { background:#FFF3EF; }
+  .warn b { color:var(--stamp); }
+  h2 { font-size:22px; margin:0 0 10px; display:flex; align-items:center; gap:10px; }
+  .num { flex:none; width:34px; height:34px; border-radius:50%; background:var(--soft); color:var(--stamp);
+         display:inline-flex; align-items:center; justify-content:center; font-size:19px; border:2px solid #F6C9BC; }
+  .num.red { background:var(--stamp); color:#fff; border-color:var(--stamp); }
+  ol, ul { padding-left:22px; margin:6px 0; }
+  li { margin:7px 0; }
+  .feat { list-style:none; padding:0; }
+  .feat li { display:flex; gap:10px; }
+  .feat li span:first-child { flex:none; }
+  .path { background:var(--soft); border-radius:14px; padding:9px 12px; font-weight:600; margin:8px 0; }
+  .btn { display:block; text-align:center; background:var(--pri); color:#fff; text-decoration:none;
+         font-size:23px; padding:16px; border-radius:22px; margin:12px 0 6px; box-shadow:0 4px 0 var(--pri-d); }
+  .btn:active { transform:translateY(2px); box-shadow:0 2px 0 var(--pri-d); }
+  .small { font-size:14px; color:var(--muted); }
+  details { background:#fff; border-radius:20px; padding:13px 18px; margin:10px 0; box-shadow:0 4px 14px rgba(120,60,20,.07); }
+  summary { cursor:pointer; font-size:18px; }
+  .qr { text-align:center; }
+  .qr img { width:200px; height:200px; image-rendering:pixelated; }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding:10px 20px 30px; }
+  a { color:var(--pri-d); }
+  :focus-visible { outline:3px solid #f5a08f; outline-offset:3px; }
+</style>
+</head>
+<body>
+
+<header>
+  <svg viewBox="0 0 108 108" class="logo" aria-hidden="true"><rect x="4" y="4" width="100" height="100" rx="30" fill="#FFF6EC" stroke="#F3DCC6" stroke-width="1.5"/><g transform="rotate(-12 54 54)"><path fill="#fff" d="M27.00,54.00 a27,27 0 1,0 54,0 a27,27 0 1,0 -54,0 Z"/><path fill="none" stroke="#E5372A" stroke-width="5" d="M27.00,54.00 a27,27 0 1,0 54,0 a27,27 0 1,0 -54,0 Z"/>
+<path fill="none" stroke="#E5372A" stroke-width="1.4" d="M32.00,54.00 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0 Z"/><path fill="#FF5A45" d="M41.30,58.00 a5.2,6.2 0 1,0 10.4,0 a5.2,6.2 0 1,0 -10.4,0 Z M43.30,66.20 a3.8,4.2 0 1,0 7.6,0 a3.8,4.2 0 1,0 -7.6,0 Z M40.80,49.80 a1.5,1.5 0 1,0 3.0,0 a1.5,1.5 0 1,0 -3.0,0 Z M43.30,48.40 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0 Z M46.40,48.60 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M49.10,50.40 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0 Z"/><path fill="#E5372A" d="M56.30,49.00 a5.2,6.2 0 1,0 10.4,0 a5.2,6.2 0 1,0 -10.4,0 Z M57.10,57.20 a3.8,4.2 0 1,0 7.6,0 a3.8,4.2 0 1,0 -7.6,0 Z M64.20,40.80 a1.5,1.5 0 1,0 3.0,0 a1.5,1.5 0 1,0 -3.0,0 Z M61.30,39.40 a1.7,1.7 0 1,0 3.4,0 a1.7,1.7 0 1,0 -3.4,0 Z M58.40,39.60 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M56.10,41.40 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0 Z"/></g></svg>
+  <h1>아울렛 발도장</h1>
+  <p>넓은 아울렛, 다녀온 매장을 다시 찾아가요</p>
+</header>
+
+<main>
+
+  <img class="shots" src="screens.jpg" width="1275" height="645" alt="앱 화면: 다녀온 매장 목록, 찾아가기 화살표, 안내도 사진 펴기, 도장 찍기">
+
+  <div class="card">
+    <h2>이런 앱이에요</h2>
+    <ul class="feat">
+      <li><span>🗺️</span><span>아울렛 <b>층별 안내도</b>를 넣어요. 안내판을 사진 찍거나, 안내판 <b>QR</b>을 찍거나, 공식 홈페이지에서 가져와요. 비스듬히 찍은 사진도 <b>반듯하게 펴져요</b>.</span></li>
+      <li><span>👣</span><span>매장에 들어갈 때 <b>도장 찍기</b>를 누르면 위치와 <b>층</b>, 메모(가격·사이즈), 사진이 남아요.</span></li>
+      <li><span>🧭</span><span>나중에 <b>찾아가기</b>를 누르면 화살표와 거리, <b>“2F로 올라가세요”</b>처럼 층까지 알려 줘요.</span></li>
+      <li><span>🔵</span><span>매장 자리를 지도에서 2곳만 눌러 두면 지도 위에 <b>내 위치</b>가 나와요.</span></li>
+      <li><span>🏬</span><span>신세계사이먼·롯데·현대 주요 프리미엄 아울렛은 목록에서 고르면 공식 층별 안내가 바로 열려요.</span></li>
+    </ul>
+    <p class="small">방문 기록·사진·지도는 폰 안에만 저장돼요. 인터넷은 지도 그림을 받을 때만 써요.</p>
+  </div>
+
+  <div class="card warn">
+    <b>⚠️ 먼저 읽어 주세요</b><br>
+    지인끼리 쓰려고 직접 만든 앱이라 플레이 스토어에 없어요. 그래서 설치할 때 폰의 보호 기능을 <b>잠깐</b> 꺼야 할 수 있어요.<br><br>
+    <b>이 페이지는 제가 직접 QR이나 링크를 보내 준 경우에만 사용하세요.</b>
+    모르는 사람이 "앱을 설치하라"며 보낸 링크는 절대 누르지 마세요.
+  </div>
+
+  <div class="card">
+    <h2><span class="num">1</span>앱 파일 받기</h2>
+    <a class="btn" href="OutletStamp.apk" download>📥 아울렛 발도장 받기</a>
+    <p class="small" style="text-align:center">버전 1.0 · 약 0.8MB · 안드로이드 8.0 이상 (아이폰은 안 돼요)</p>
+    <ul>
+      <li>"<b>이 파일은 위험할 수 있습니다</b>"라고 나오면 <b>그래도 다운로드</b>를 눌러요. 앱 파일이면 항상 나오는 안내예요.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">2</span>보호 기능 잠깐 끄기 (삼성폰)</h2>
+    <p>삼성폰은 이걸 안 끄면 설치 버튼이 막혀요.</p>
+    <div class="path">설정 → 보안 및 개인정보 보호 → 보안 위험 자동 차단 → 끄기</div>
+    <p class="small">설치하다가 "<b>기기 보호를 위해 앱 차단됨</b>"이 나오면 Play 프로텍트도 잠깐 꺼요:<br>
+      Play 스토어 → 오른쪽 위 내 사진 → Play 프로텍트 → 오른쪽 위 ⚙ → "Play 프로텍트로 앱 검사" 끄기</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">3</span>설치하기</h2>
+    <ol>
+      <li>다운로드 완료 알림을 누르거나, <b>내 파일 → 다운로드</b>에서 <b>OutletStamp.apk</b>를 눌러요.</li>
+      <li>"<b>출처를 알 수 없는 앱</b>"이 나오면 <b>설정</b> → <b>이 출처 허용</b> 켜기 → 뒤로 가기</li>
+      <li><b>설치</b>를 눌러요. 다 되면 <b>열기</b>.</li>
+    </ol>
+  </div>
+
+  <div class="card warn">
+    <h2><span class="num red">4</span>꼭! 다시 켜기</h2>
+    <p>설치가 끝나면 <b>2번에서 끈 것을 바로 다시 켜 주세요.</b> 꺼 둔 채로 두면 진짜 나쁜 앱도 막아 주지 못해요.</p>
+    <ul>
+      <li>보안 위험 자동 차단 → <b>켜기</b></li>
+      <li>Play 프로텍트로 앱 검사를 껐다면 → <b>켜기</b></li>
+      <li>3번에서 켠 "이 출처 허용" → <b>끄기</b><br>
+        <span class="small">설정 → 애플리케이션 → 오른쪽 위 ⋮ → 특별한 접근 → 출처를 알 수 없는 앱 설치</span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">5</span>시작하기</h2>
+    <ol>
+      <li>앱을 열면 <b>위치 권한</b>을 물어봐요. <b>앱 사용 중에만 허용</b> + <b>정확한 위치</b>를 골라 주세요.</li>
+      <li><b>＋ 아울렛 추가</b> → 목록에서 아울렛을 고르거나 이름을 써요. 층(1F·2F·3F…)도 골라요.</li>
+      <li>위쪽 <b>“지금 몇 층?”</b>에서 지금 층을 누르고, 그 층 <b>지도 넣기</b> (안내판 사진·QR·홈페이지).</li>
+      <li>매장에 들어갈 때마다 <b>👣 도장 찍기</b> → 지도에서 매장 자리를 한 번 눌러요. (처음 2곳만 직접, 다음부터는 앱이 찾아 줘요)</li>
+      <li>다시 가고 싶은 매장은 목록에서 <b>찾아가기</b>!</li>
+    </ol>
+  </div>
+
+  <details>
+    <summary>위치가 많이 틀려요</summary>
+    <p>건물 안 깊숙한 곳은 GPS가 수십 m 틀릴 수 있어요. 야외·통로·창가에서 더 정확해요. 폰의 <b>Wi-Fi를 켜 두면</b>(연결은 안 해도 돼요) 실내 위치가 좋아져요. 위치가 부정확할 때는 지도에 눌러 둔 매장 자리를 같이 보세요.</p>
+  </details>
+  <details>
+    <summary>층은 왜 직접 골라야 해요?</summary>
+    <p>GPS는 몇 층인지 모르기 때문이에요. 층을 옮길 때마다 위쪽 층 버튼을 눌러 주세요. 찾아갈 때 "2F로 올라가세요"처럼 알려 줘요.</p>
+  </details>
+  <details>
+    <summary>화살표 방향이 이상해요</summary>
+    <p>폰으로 공중에 <b>8자</b>를 몇 번 그려 주세요. 나침반이 다시 맞춰져요. 자석 케이스는 나침반을 방해할 수 있어요.</p>
+  </details>
+  <details>
+    <summary>QR을 찍었는데 지도가 안 나와요</summary>
+    <p>안내판 QR이 지도가 아니라 앱 설치·이벤트 페이지로 연결되는 경우도 있어요. 그럴 땐 안내판을 <b>📷 사진</b>으로 찍어 주세요. 열린 페이지에서는 지도 그림을 <b>길게 누르거나</b>, 위쪽 <b>🔍 그림 찾기</b> / <b>📸 화면 담기</b>를 써 보세요.</p>
+  </details>
+  <details>
+    <summary>"앱이 설치되지 않음"이 나와요</summary>
+    <p>예전에 다른 곳에서 받은 같은 이름의 앱이 있으면 그 앱을 <b>삭제</b>한 다음 다시 설치해 보세요. (삭제하면 그 앱의 기록은 지워져요)</p>
+  </details>
+  <details>
+    <summary>새 버전이 나오면요?</summary>
+    <p>이 페이지에서 똑같이 받아서 설치하면 돼요. 아울렛·지도·도장 기록은 그대로 남아요. (2~4번 과정은 똑같이 해야 해요)</p>
+  </details>
+
+  <div class="card qr">
+    <p style="margin-top:0"><b>다른 사람에게 이 페이지 알려 주기</b></p>
+    <img src="qr.png" alt="이 페이지 QR 코드">
+    <p class="small">휴대폰 카메라로 찍으면 이 페이지가 열려요</p>
+  </div>
+
+</main>
+
+<footer>아울렛 발도장 · 지인 배포용<br>층별 안내도는 각 아울렛 운영사의 것이며 앱에 들어 있지 않아요 · 글꼴: 배달의민족 주아 (SIL OFL) · QR 읽기: ZXing (Apache 2.0)</footer>
+</body>
+</html>
