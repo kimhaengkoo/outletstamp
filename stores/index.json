@@ -8,7 +8,7 @@
     "WEST"
    ],
    "updated": "2026-12-14T11:34+09:00",
-   "checked": "2026-12-14T11:34+09:00",
+   "checked": "2026-12-14T11:44+09:00",
    "ok": true
   },
   "ss-02": {
@@ -20,7 +20,7 @@
     "2F"
    ],
    "updated": "2026-12-14T11:34+09:00",
-   "checked": "2026-12-14T11:34+09:00",
+   "checked": "2026-12-14T11:44+09:00",
    "ok": true
   },
   "ss-03": {
@@ -37,7 +37,7 @@
     "SOUTH 2F"
    ],
    "updated": "2026-12-14T11:34+09:00",
-   "checked": "2026-12-14T11:34+09:00",
+   "checked": "2026-12-14T11:44+09:00",
    "ok": true
   },
   "ss-05": {
@@ -54,7 +54,7 @@
     "스포츠관"
    ],
    "updated": "2026-12-14T11:34+09:00",
-   "checked": "2026-12-14T11:34+09:00",
+   "checked": "2026-12-14T11:44+09:00",
    "ok": true
   },
   "ss-06": {
@@ -65,69 +65,179 @@
     "G"
    ],
    "updated": "2026-12-14T11:34+09:00",
-   "checked": "2026-12-14T11:34+09:00",
+   "checked": "2026-12-14T11:44+09:00",
    "ok": true
   },
   "lt-0346": {
    "name": "롯데프리미엄아울렛 이천점",
-   "ok": false,
-   "error": "층 목록을 못 찾음 | {\"url\": \"https://m.lotteshopping.com/store/floor/main?cstrCd=0346\", \"status\": 200, \"size\": 91795, \"title\": \"층별 안내\"}",
-   "checked": "2026-12-14T11:41+09:00"
+   "count": 329,
+   "floors": [
+    "Fashion Ville B1",
+    "Fashion Ville 1F",
+    "Fashion Ville 2F",
+    "Fashion Ville 3F",
+    "Kids Ville 1F",
+    "Kids Ville 2F",
+    "Kids Ville 3F",
+    "Sports Ville 1F",
+    "Sports Ville 2F"
+   ],
+   "updated": "2026-12-14T11:44+09:00",
+   "checked": "2026-12-14T11:44+09:00",
+   "ok": true
   },
   "lt-0339": {
    "name": "롯데프리미엄아울렛 파주점",
-   "ok": false,
-   "error": "층 목록을 못 찾음",
-   "checked": "2026-12-14T11:34+09:00"
+   "count": 269,
+   "floors": [
+    "Fashion Ville B1",
+    "Fashion Ville 1F",
+    "Fashion Ville 2F",
+    "Fashion Ville 3F",
+    "Fashion Ville 4F",
+    "Luxury Ville 1F",
+    "Luxury Ville 2F",
+    "Luxury Ville 3F",
+    "Sports Ville 1F",
+    "Sports Ville 2F",
+    "Sports Ville 3F",
+    "Youth Culture Ville 1F",
+    "Youth Culture Ville 2F"
+   ],
+   "updated": "2026-12-14T11:44+09:00",
+   "checked": "2026-12-14T11:44+09:00",
+   "ok": true
   },
   "lt-0362": {
    "name": "롯데프리미엄아울렛 기흥점",
-   "ok": false,
-   "error": "층 목록을 못 찾음",
-   "checked": "2026-12-14T11:34+09:00"
+   "count": 299,
+   "floors": [
+    "B3",
+    "B2",
+    "B1",
+    "1F",
+    "2F",
+    "3F"
+   ],
+   "updated": "2026-12-14T11:44+09:00",
+   "checked": "2026-12-14T11:44+09:00",
+   "ok": true
   },
   "lt-0406": {
    "name": "롯데프리미엄아울렛 의왕점",
-   "ok": false,
-   "error": "층 목록을 못 찾음",
-   "checked": "2026-12-14T11:34+09:00"
+   "count": 271,
+   "floors": [
+    "FINE VILLE 1F",
+    "FINE VILLE 2F",
+    "FINE VILLE GF",
+    "FINE VILLE MF",
+    "GLASS VILLE 1F",
+    "GLASS VILLE 2F",
+    "PLAY VILLE 1F"
+   ],
+   "updated": "2026-12-14T11:44+09:00",
+   "checked": "2026-12-14T11:44+09:00",
+   "ok": true
   },
   "lt-0352": {
    "name": "롯데프리미엄아울렛 동부산점",
-   "ok": false,
-   "error": "층 목록을 못 찾음",
-   "checked": "2026-12-14T11:34+09:00"
+   "count": 424,
+   "floors": [
+    "본동 B1",
+    "본동 1F",
+    "본동 2F",
+    "본동 3F",
+    "본동 4F",
+    "쇼핑몰 1F",
+    "쇼핑몰 2F",
+    "쇼핑몰 3F"
+   ],
+   "updated": "2026-12-14T11:44+09:00",
+   "checked": "2026-12-14T11:44+09:00",
+   "ok": true
   },
   "lt-0331": {
    "name": "롯데프리미엄아울렛 김해점",
-   "ok": false,
-   "error": "층 목록을 못 찾음",
-   "checked": "2026-12-14T11:34+09:00"
+   "count": 277,
+   "floors": [
+    "B1",
+    "1F",
+    "2F",
+    "3F",
+    "4F"
+   ],
+   "updated": "2026-12-14T11:44+09:00",
+   "checked": "2026-12-14T11:44+09:00",
+   "ok": true
   },
   "hd-B00172000": {
    "name": "현대프리미엄아울렛 김포점",
-   "ok": false,
-   "error": "매장이 너무 적음 (0) | {\"url\": \"https://www.ehyundai.com/mobile/branch/DP/branch.do?branchCd=B00172000&menuType=floorList\", \"status\": 200, \"size\": 109018, \"title\": \"현대프리미엄아울렛 김포점 층별안내 ㅣ 현대백화점\"}",
-   "checked": "2026-12-14T11:41+09:00"
+   "count": 346,
+   "floors": [
+    "B2",
+    "B1",
+    "1F",
+    "2F",
+    "3F",
+    "타워존 B2",
+    "타워존 B1",
+    "타워존 1F",
+    "타워존 2F",
+    "타워존 3F",
+    "타워존 4F",
+    "타워존 5F",
+    "타워존 6F",
+    "타워존 7F"
+   ],
+   "updated": "2026-12-14T11:44+09:00",
+   "checked": "2026-12-14T11:44+09:00",
+   "ok": true
   },
   "hd-B00174000": {
    "name": "현대프리미엄아울렛 송도점",
-   "ok": false,
-   "error": "매장이 너무 적음 (0)",
-   "checked": "2026-12-14T11:34+09:00"
+   "count": 293,
+   "floors": [
+    "B3",
+    "B2",
+    "B1",
+    "1F",
+    "2F",
+    "3F"
+   ],
+   "updated": "2026-12-14T11:44+09:00",
+   "checked": "2026-12-14T11:44+09:00",
+   "ok": true
   },
   "hd-B00177000": {
    "name": "현대프리미엄아울렛 대전점",
-   "ok": false,
-   "error": "매장이 너무 적음 (0)",
-   "checked": "2026-12-14T11:34+09:00"
+   "count": 248,
+   "floors": [
+    "1F",
+    "2F",
+    "3F"
+   ],
+   "updated": "2026-12-14T11:44+09:00",
+   "checked": "2026-12-14T11:44+09:00",
+   "ok": true
   },
   "hd-B00178000": {
    "name": "현대프리미엄아울렛 SPACE 1",
-   "ok": false,
-   "error": "매장이 너무 적음 (0)",
-   "checked": "2026-12-14T11:34+09:00"
+   "count": 297,
+   "floors": [
+    "B1",
+    "1F",
+    "2F",
+    "3F",
+    "4F",
+    "5F",
+    "타워존 1F",
+    "타워존 2F",
+    "타워존 3F"
+   ],
+   "updated": "2026-12-14T11:44+09:00",
+   "checked": "2026-12-14T11:44+09:00",
+   "ok": true
   }
  },
- "checked": "2026-12-14T11:41+09:00"
+ "checked": "2026-12-14T11:44+09:00"
 }
