@@ -71,8 +71,8 @@
   "lt-0346": {
    "name": "롯데프리미엄아울렛 이천점",
    "ok": false,
-   "error": "층 목록을 못 찾음",
-   "checked": "2026-12-14T11:34+09:00"
+   "error": "층 목록을 못 찾음 | {\"url\": \"https://m.lotteshopping.com/store/floor/main?cstrCd=0346\", \"status\": 200, \"size\": 91795, \"title\": \"층별 안내\"}",
+   "checked": "2026-12-14T11:41+09:00"
   },
   "lt-0339": {
    "name": "롯데프리미엄아울렛 파주점",
@@ -107,8 +107,8 @@
   "hd-B00172000": {
    "name": "현대프리미엄아울렛 김포점",
    "ok": false,
-   "error": "매장이 너무 적음 (0)",
-   "checked": "2026-12-14T11:34+09:00"
+   "error": "매장이 너무 적음 (0) | {\"url\": \"https://www.ehyundai.com/mobile/branch/DP/branch.do?branchCd=B00172000&menuType=floorList\", \"status\": 200, \"size\": 109018, \"title\": \"현대프리미엄아울렛 김포점 층별안내 ㅣ 현대백화점\"}",
+   "checked": "2026-12-14T11:41+09:00"
   },
   "hd-B00174000": {
    "name": "현대프리미엄아울렛 송도점",
@@ -129,5 +129,5 @@
    "checked": "2026-12-14T11:34+09:00"
   }
  },
- "checked": "2026-12-14T11:34+09:00"
+ "checked": "2026-12-14T11:41+09:00"
 }
