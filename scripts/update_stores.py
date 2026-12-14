@@ -50,6 +50,8 @@ OUTLETS = [
     ('hd-B00178000', '현대프리미엄아울렛 SPACE 1', 'hd', 'B00178000'),
 ]
 
+LAST = {}
+
 PHONE = re.compile(r'0\d{1,2}-\d{3,4}-\d{4}|1\d{3}-\d{4}')
 
 
@@ -65,7 +67,16 @@ def get(url, referer=None, tries=3):
             with urllib.request.urlopen(req, timeout=30) as r:
                 data = r.read()
                 cs = r.headers.get_content_charset() or 'utf-8'
-                return data.decode(cs, errors='replace')
+                text = data.decode(cs, errors='replace')
+                LAST.update(url=r.geturl(), status=r.status, size=len(text),
+                            title=(re.search(r'<title[^>]*>([^<]{0,80})', text, re.I) or [None, ''])[1].strip())
+                return text
+        except urllib.error.HTTPError as e:
+            last = e
+            LAST.update(url=url, status=e.code, size=0, title='')
+            if e.code in (403, 404):
+                break
+            time.sleep(2 + i * 3)
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
             last = e
             time.sleep(2 + i * 3)
@@ -373,9 +384,9 @@ def main():
             print(f'  매장 {len(stores)}곳, 층·구역 {floors}' + (' (바뀐 것 없음)' if same else ' (갱신)'))
         except Exception as e:
             failed += 1
-            print('  실패:', e)
+            print('  실패:', e, '| 마지막 응답:', LAST)
             index['outlets'].setdefault(oid, {'name': name})
-            index['outlets'][oid].update({'ok': False, 'error': str(e)[:200], 'checked': now})
+            index['outlets'][oid].update({'ok': False, 'error': (str(e) + ' | ' + json.dumps(LAST, ensure_ascii=False))[:400], 'checked': now})
     index['checked'] = now
     with open(idx_path, 'w', encoding='utf-8') as f:
         json.dump(index, f, ensure_ascii=False, indent=1)
