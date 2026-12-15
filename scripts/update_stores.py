@@ -49,6 +49,10 @@ OUTLETS = [
     ('hd-B00174000', '현대프리미엄아울렛 송도점', 'hd', 'B00174000'),
     ('hd-B00177000', '현대프리미엄아울렛 대전점', 'hd', 'B00177000'),
     ('hd-B00178000', '현대프리미엄아울렛 SPACE 1', 'hd', 'B00178000'),
+    ('hd-B00171000', '현대아울렛 가산점', 'hd', 'B00171000'),
+    ('hd-B00173000', '현대아울렛 동대문점', 'hd', 'B00173000'),
+    ('hd-B00175000', '현대아울렛 가든파이브점', 'hd', 'B00175000'),
+    ('hd-B00176000', '현대아울렛 대구점', 'hd', 'B00176000'),
 ]
 
 LAST = {}
@@ -299,7 +303,7 @@ def fetch_hd(code):
     pages = [('', first)]
     if 'outletYN=Y' in first:                       # 타워존 같은 별관
         try:
-            pages.append(('타워존', get(base + '&outletYN=Y', base)))
+            pages.append(('별관' if code == 'B00175000' else '타워존', get(base + '&outletYN=Y', base)))
         except Exception as e:
             print('  별관 실패:', e)
     stores = []
